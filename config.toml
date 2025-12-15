@@ -1,0 +1,10 @@
+# HTTP Proxy Configuration
+
+# Starting port number for the proxy servers
+starting_port = 5001
+
+# Total number of proxy servers to spawn
+total_proxies = 1
+
+# Upstream HTTP proxy address (host:port)
+upstream_proxy = "127.0.0.1:8001"
